@@ -1,20 +1,20 @@
 /**
  * Small console logger. In production only warnings and errors print, so the console stays clean
  * for customers; turn everything on in any browser with
- *   localStorage.setItem('trimdesk.debug', '1')   (and reload)
+ *   localStorage.setItem('tillscope.debug', '1')   (and reload)
  * Development builds always print everything.
  */
 
 function debugEnabled(): boolean {
   if (import.meta.env.DEV) return true;
   try {
-    return localStorage.getItem('trimdesk.debug') === '1';
+    return localStorage.getItem('tillscope.debug') === '1';
   } catch {
     return false;
   }
 }
 
-const PREFIX = '[TrimDesk]';
+const PREFIX = '[TillScope]';
 
 export const log = {
   debug: (...args: unknown[]) => {

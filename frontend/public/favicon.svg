@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- TrimDesk mark: same gradient tile and white scissors as components/BrandMark.tsx.
-       Scissors geometry from Lucide (ISC licence). -->
+  <!-- TillScope mark: same gradient tile and white magnifier-over-bars as components/BrandMark.tsx. -->
   <defs>
     <linearGradient id="tile" x1="0.2" y1="0" x2="0.8" y2="1">
       <stop offset="0" stop-color="#5ea8ff"/>
@@ -14,12 +13,10 @@
     <rect width="64" height="64" fill="url(#tile)"/>
     <rect width="64" height="32" fill="#ffffff" fill-opacity="0.15"/>
   </g>
-  <g transform="translate(14.5 14.5) scale(1.46)" fill="none" stroke="#ffffff" stroke-width="2.5"
+  <g transform="translate(13 13) scale(1.58)" fill="none" stroke="#ffffff" stroke-width="2.5"
      stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="6" cy="6" r="3"/>
-    <path d="M8.12 8.12 12 12"/>
-    <path d="M20 4 8.12 15.88"/>
-    <circle cx="6" cy="18" r="3"/>
-    <path d="M14.8 14.8 20 20"/>
+    <circle cx="10.5" cy="10.5" r="7"/>
+    <path d="M15.6 15.6 20.5 20.5"/>
+    <path d="M7.5 13v-1.5M10.5 13V8M13.5 13V10"/>
   </g>
 </svg>

@@ -1,6 +1,6 @@
-# Deploying TrimDesk to Railway
+# Deploying TillScope to Railway
 
-One Railway project with two services: **trimdesk** (this repo's `Dockerfile`: Spring Boot serving
+One Railway project with two services: **tillscope** (this repo's `Dockerfile`: Spring Boot serving
 the API and the built React app on one HTTPS address) and **Postgres**. The database is reachable
 only over Railway's private network.
 
@@ -61,7 +61,7 @@ can cost at most $10.
 
 Open the domain in a private window:
 
-- [ ] Login page shows **TrimDesk**; each of the four demo roles signs in
+- [ ] Login page shows **TillScope**; each of the four demo roles signs in
 - [ ] Cashier: bill demo customer 99105 51967 with 1, 2, F3; receipt prints
 - [ ] HQ dashboard: chart runs up to yesterday; royalty page loads and exports CSV
 - [ ] A deep link such as `/royalty` opens directly (not a 404) after signing in
@@ -87,7 +87,7 @@ crashes as ERROR with a stack trace), and browser crashes (`com.groomdesk.client
 masked (`99XXXXXX67`); passwords, tokens and request bodies are never logged.
 
 - More detail: set `LOGGING_LEVEL_COM_GROOMDESK=DEBUG` on the app service and deploy; remove it after.
-- Browser console detail on any machine: run `localStorage.setItem('trimdesk.debug', '1')` in the
+- Browser console detail on any machine: run `localStorage.setItem('tillscope.debug', '1')` in the
   console and reload (production otherwise prints warnings and errors only).
 - Bad deploy: **Deployments** → previous successful deploy → **Redeploy**.
 

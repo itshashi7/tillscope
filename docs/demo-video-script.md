@@ -1,4 +1,4 @@
-# TrimDesk: 2-minute demo video script
+# TillScope: 2-minute demo video script
 
 Record at 1366×768 in a clean Chrome window (no bookmarks bar, zoom 100%) on the deployed link.
 Start each scene already signed in; switch roles between takes, not on camera.
@@ -13,7 +13,7 @@ Numbers on screen come from the seeded data, so read them off the screen rather 
 | 1:05–1:20 | Back on HQ: the **Today** card shows the new bills | "And HQ already sees those bills. No end-of-day reports." |
 | 1:20–1:45 | **Royalty** page, last month. Point at one franchise's royalty due, then Export CSV | "Royalties calculate themselves: each franchise's taxable revenue times its rate, ready for the accountant as a spreadsheet." |
 | 1:45–1:55 | Phone: dashboard on the bottom-tab layout | "Owners get the same view on their phone." |
-| 1:55–2:00 | Login screen with the TrimDesk logo | "TrimDesk. Every counter, every outlet, one desk." |
+| 1:55–2:00 | Login screen with the TillScope logo | "TillScope. Every till, every outlet, in one view." |
 
 ## Before recording
 

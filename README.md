@@ -1,10 +1,10 @@
-# TrimDesk
+# TillScope
 
-**Multi-outlet billing and franchise analytics for men's grooming chains.**
+**Billing and HQ reports for salon and spa chains.**
 
-TrimDesk is a full-stack point-of-sale and head-office reporting platform for multi-outlet salon and grooming chains. I built it independently as a working prototype; it runs on generated demo data, not a real client's.
+TillScope is a full-stack point-of-sale and head-office reporting platform for multi-outlet salon, spa and grooming chains. I built it independently as a working prototype; it runs on generated demo data, not a real client's.
 
-🔗 **Live demo:** [trimdesk.up.railway.app](https://trimdesk.up.railway.app) · 🎥 **Demo video:** [YouTube](https://youtu.be/883OPWghbuM)
+🔗 **Live demo:** [tillscope.up.railway.app](https://tillscope.up.railway.app) · 🎥 **Demo video:** [YouTube](https://youtu.be/883OPWghbuM)
 
 ![HQ dashboard: revenue, bills and outlet ranking across all outlets](docs/dashboard.png)
 

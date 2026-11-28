@@ -1,10 +1,11 @@
-import { Scissors } from 'lucide-react';
-
 /**
- * TrimDesk logo: gradient tile with a bold white scissors and a soft top highlight.
- * Deliberately unlike the flat nav buttons so it never reads as something to click.
+ * TillScope logo: gradient tile with a white magnifier over three rising bars ("a view into
+ * every till"), and a soft top highlight. Kept industry-neutral so it fits salons, spas and
+ * parlours alike. Deliberately unlike the flat nav buttons so it never reads as something to click.
+ * The same geometry is drawn in public/favicon.svg.
  */
 export function BrandMark({ size = 36 }: { size?: number }) {
+  const glyph = size * 0.56;
   return (
     <span
       aria-hidden
@@ -17,7 +18,21 @@ export function BrandMark({ size = 36 }: { size?: number }) {
       }}
     >
       <span className="absolute inset-x-0 top-0 h-1/2 bg-white/15" />
-      <Scissors size={size * 0.52} strokeWidth={2.3} className="relative" />
+      <svg
+        viewBox="0 0 24 24"
+        width={glyph}
+        height={glyph}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth={2.3}
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="relative"
+      >
+        <circle cx="10.5" cy="10.5" r="7" />
+        <path d="M15.6 15.6 20.5 20.5" />
+        <path d="M7.5 13v-1.5M10.5 13V8M13.5 13V10" />
+      </svg>
     </span>
   );
 }

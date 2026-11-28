@@ -1,6 +1,6 @@
-# TrimDesk — project spec (prototype for multi-outlet salon chains)
+# TillScope — project spec (prototype for multi-outlet salon chains)
 
-> Product name: **TrimDesk** (renamed from the working name GroomDesk; shown name lives in
+> Product name: **TillScope** (renamed from TrimDesk, and before that the working name GroomDesk; shown name lives in
 > `frontend/src/lib/brand.ts`, internal identifiers such as `com.groomdesk` keep the old name). This is a **generic prototype** for
 > multi-outlet men's grooming and salon franchise chains. Goal: a convincing, fast, realistic demo built over one weekend.
 > Not production software. Prefer speed and polish of the demo flow over completeness.

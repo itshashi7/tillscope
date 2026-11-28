@@ -14,7 +14,7 @@ web
 
 ## Product Purpose
 
-TrimDesk is a pitch prototype that shows three things: keyboard-fast billing at the counter; a customer's history following them to any outlet; and HQ seeing every outlet live with franchise royalties calculated automatically. It is a convincing demo built in a weekend, not production software.
+TillScope is a pitch prototype that shows three things: keyboard-fast billing at the counter; a customer's history following them to any outlet; and HQ seeing every outlet live with franchise royalties calculated automatically. It is a convincing demo built in a weekend, not production software.
 
 ## Positioning
 
@@ -37,7 +37,7 @@ One shared customer record across every outlet of a franchise chain, plus royalt
 
 ## Brand Commitments
 
-- Product name "TrimDesk" (renamed from the working name "GroomDesk"; internal code identifiers keep the old name).
+- Product name "TillScope" (renamed from TrimDesk on 2026-11-28 so it fits spas and parlours too; earlier working name "GroomDesk"; internal code identifiers keep the old name).
 - Generic prototype: no real chain's name, logo or brand assets. The login screen carries a small "Prototype · demo data only" caption.
 - White-label: HQ can switch the accent colour (presets "Neutral" and "Brand", the client's own colour); text on the accent must meet WCAG 4.5:1.
 

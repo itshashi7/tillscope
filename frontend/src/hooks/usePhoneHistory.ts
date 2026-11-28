@@ -26,7 +26,7 @@ function write(key: string, entries: string[]) {
  * the counter machine, newest last, at most 20 numbers.
  */
 export function usePhoneHistory(scope: string | number | undefined) {
-  const key = `trimdesk.phoneHistory.${scope ?? 'anon'}`;
+  const key = `tillscope.phoneHistory.${scope ?? 'anon'}`;
   const [entries, setEntries] = useState<string[]>(() => read(key));
   /** Position in `entries` while browsing; null while the cashier is typing. */
   const cursor = useRef<number | null>(null);
