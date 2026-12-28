@@ -4,7 +4,7 @@
 
 TillScope is a full-stack point-of-sale and head-office reporting platform for multi-outlet salon, spa and grooming chains. I built it independently as a working prototype; it runs on generated demo data, not a real client's.
 
-🔗 **Live demo:** [tillscope.up.railway.app](https://tillscope.up.railway.app) · 🎥 **Demo video:** [YouTube](https://youtu.be/883OPWghbuM)
+🔗 **Live demo:** [tillscope.up.railway.app](https://tillscope.up.railway.app) · 🎥 **Demo video:** [YouTube](https://youtu.be/5KJKjIb2w7U)
 
 ![HQ dashboard: revenue, bills and outlet ranking across all outlets](docs/dashboard.png)
 
